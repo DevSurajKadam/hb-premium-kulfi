@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" role="img" aria-label="Pistachios close-up">
+<defs>
+  <filter id="blur4-g-pistachio" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="blur10-g-pistachio" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+  <filter id="blur22-g-pistachio" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+  <filter id="noise-g-pistachio" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.6 0"/>
+    <feComposite operator="in" in2="SourceGraphic"/>
+  </filter>
+  <radialGradient id="bg-g-pistachio" cx="50%" cy="40%" r="75%">
+    <stop offset="0" stop-color="#262a3d"/><stop offset="0.5" stop-color="#10121D"/><stop offset="1" stop-color="#06070b"/>
+  </radialGradient>
+  <radialGradient id="glow-g-pistachio" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#D9AD37" stop-opacity="0.32"/><stop offset="1" stop-color="#D9AD37" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="gold-g-pistachio" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F3D27A"/><stop offset="0.5" stop-color="#D9AD37"/><stop offset="1" stop-color="#9C7420"/>
+  </linearGradient>
+  <linearGradient id="stick-g-pistachio" x1="0" x2="1">
+    <stop offset="0" stop-color="#B98E5A"/><stop offset="0.35" stop-color="#E9CF9E"/><stop offset="0.7" stop-color="#D2AE74"/><stop offset="1" stop-color="#9C7444"/>
+  </linearGradient>
+  <radialGradient id="pista-g-pistachio" cx="40%" cy="35%" r="70%">
+    <stop offset="0" stop-color="#D4E78E"/><stop offset="0.55" stop-color="#9DC255"/><stop offset="1" stop-color="#5F8A2E"/>
+  </radialGradient>
+  <linearGradient id="almondsl-g-pistachio" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#FBF1DC"/><stop offset="1" stop-color="#E2CB9E"/>
+  </linearGradient>
+  <radialGradient id="spot-g-pistachio" cx="50%" cy="45%" r="65%">
+    <stop offset="0" stop-color="#2b2f44"/><stop offset="0.6" stop-color="#141726"/><stop offset="1" stop-color="#07080c"/>
+  </radialGradient>
+  <linearGradient id="table-g-pistachio" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+  </linearGradient>
+</defs>
+<rect width="900" height="700" fill="url(#spot-g-pistachio)"/>
+<rect width="900" height="700" fill="#000" opacity="0.06" filter="url(#noise-g-pistachio)"/>
+<rect y="385.00000000000006" width="900" height="315" fill="url(#table-g-pistachio)"/>
+<defs><radialGradient id="shell-g-pistachio" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#F3E7CC"/><stop offset="0.6" stop-color="#D9C39A"/><stop offset="1" stop-color="#A88D5F"/></radialGradient></defs><g transform="translate(294.4 238.2) rotate(215.0) scale(-1.7 1.7)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -8.002066242042929 24.7 -8.002066242042929 37.24 0 C24.7 8.002066242042929 5.7 8.002066242042929 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -5.60144636943005 23.56 -5.60144636943005 34.96 0 C23.56 5.60144636943005 6.84 5.60144636943005 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(209.7 288.9) rotate(68.1) scale(-1.6 1.6)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -6.974523873534054 24.7 -6.974523873534054 37.24 0 C24.7 6.974523873534054 5.7 6.974523873534054 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -4.882166711473837 23.56 -4.882166711473837 34.96 0 C23.56 4.882166711473837 6.84 4.882166711473837 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(686.6 323.0) rotate(249.3) scale(-1.9 1.9)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -7.599520005751401 24.7 -7.599520005751401 37.24 0 C24.7 7.599520005751401 5.7 7.599520005751401 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -5.319664004025981 23.56 -5.319664004025981 34.96 0 C23.56 5.319664004025981 6.84 5.319664004025981 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(374.9 338.2) rotate(205.3) scale(-1.8 1.8)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -10.45357311470434 24.7 -10.45357311470434 37.24 0 C24.7 10.45357311470434 5.7 10.45357311470434 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -7.317501180293038 23.56 -7.317501180293038 34.96 0 C23.56 7.317501180293038 6.84 7.317501180293038 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(670.0 341.3) rotate(36.9) scale(-1.8 1.8)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -6.162702618632466 24.7 -6.162702618632466 37.24 0 C24.7 6.162702618632466 5.7 6.162702618632466 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -4.313891833042725 23.56 -4.313891833042725 34.96 0 C23.56 4.313891833042725 6.84 4.313891833042725 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(369.2 346.3) rotate(115.3) scale(1.7 1.7)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -6.814778578933328 24.7 -6.814778578933328 37.24 0 C24.7 6.814778578933328 5.7 6.814778578933328 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -4.770345005253329 23.56 -4.770345005253329 34.96 0 C23.56 4.770345005253329 6.84 4.770345005253329 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(-36.6 357.1) rotate(349.4) scale(-2.0 2.0)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -8.30677740694955 24.7 -8.30677740694955 37.24 0 C24.7 8.30677740694955 5.7 8.30677740694955 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -5.814744184864685 23.56 -5.814744184864685 34.96 0 C23.56 5.814744184864685 6.84 5.814744184864685 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(429.3 362.3) rotate(94.3) scale(1.6 1.6)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -7.597402560990304 24.7 -7.597402560990304 37.24 0 C24.7 7.597402560990304 5.7 7.597402560990304 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -5.3181817926932125 23.56 -5.3181817926932125 34.96 0 C23.56 5.3181817926932125 6.84 5.3181817926932125 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(459.4 382.8) rotate(329.9) scale(-2.0 2.0)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -10.122638592962176 24.7 -10.122638592962176 37.24 0 C24.7 10.122638592962176 5.7 10.122638592962176 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -7.085847015073522 23.56 -7.085847015073522 34.96 0 C23.56 7.085847015073522 6.84 7.085847015073522 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(621.7 400.7) rotate(5.8) scale(-2.0 2.0)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -8.153291278984398 24.7 -8.153291278984398 37.24 0 C24.7 8.153291278984398 5.7 8.153291278984398 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -5.707303895289078 23.56 -5.707303895289078 34.96 0 C23.56 5.707303895289078 6.84 5.707303895289078 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(293.8 403.4) rotate(220.2) scale(1.8 1.8)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -8.004425943363458 24.7 -8.004425943363458 37.24 0 C24.7 8.004425943363458 5.7 8.004425943363458 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -5.6030981603544205 23.56 -5.6030981603544205 34.96 0 C23.56 5.6030981603544205 6.84 5.6030981603544205 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(524.8 403.6) rotate(29.2) scale(1.8 1.8)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -9.121850460302085 24.7 -9.121850460302085 37.24 0 C24.7 9.121850460302085 5.7 9.121850460302085 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -6.385295322211459 23.56 -6.385295322211459 34.96 0 C23.56 6.385295322211459 6.84 6.385295322211459 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(236.1 404.8) rotate(18.0) scale(-1.9 1.9)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -6.545398792717606 24.7 -6.545398792717606 37.24 0 C24.7 6.545398792717606 5.7 6.545398792717606 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -4.581779154902324 23.56 -4.581779154902324 34.96 0 C23.56 4.581779154902324 6.84 4.581779154902324 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(604.4 405.0) rotate(292.1) scale(-1.9 1.9)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -6.457755302544683 24.7 -6.457755302544683 37.24 0 C24.7 6.457755302544683 5.7 6.457755302544683 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -4.520428711781278 23.56 -4.520428711781278 34.96 0 C23.56 4.520428711781278 6.84 4.520428711781278 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(128.6 411.2) rotate(277.0) scale(-1.7 1.7)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -9.845919441897422 24.7 -9.845919441897422 37.24 0 C24.7 9.845919441897422 5.7 9.845919441897422 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -6.892143609328195 23.56 -6.892143609328195 34.96 0 C23.56 6.892143609328195 6.84 6.892143609328195 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(343.1 414.8) rotate(209.1) scale(1.7 1.7)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -10.105144809465855 24.7 -10.105144809465855 37.24 0 C24.7 10.105144809465855 5.7 10.105144809465855 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -7.073601366626098 23.56 -7.073601366626098 34.96 0 C23.56 7.073601366626098 6.84 7.073601366626098 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(378.9 418.9) rotate(172.6) scale(2.0 2.0)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -6.077295931521803 24.7 -6.077295931521803 37.24 0 C24.7 6.077295931521803 5.7 6.077295931521803 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -4.254107152065262 23.56 -4.254107152065262 34.96 0 C23.56 4.254107152065262 6.84 4.254107152065262 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(-50.1 419.4) rotate(55.9) scale(1.9 1.9)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -8.912050501909107 24.7 -8.912050501909107 37.24 0 C24.7 8.912050501909107 5.7 8.912050501909107 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -6.238435351336374 23.56 -6.238435351336374 34.96 0 C23.56 6.238435351336374 6.84 6.238435351336374 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(566.4 420.2) rotate(245.9) scale(1.7 1.7)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -10.64523419039324 24.7 -10.64523419039324 37.24 0 C24.7 10.64523419039324 5.7 10.64523419039324 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -7.451663933275267 23.56 -7.451663933275267 34.96 0 C23.56 7.451663933275267 6.84 7.451663933275267 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(704.3 462.5) rotate(353.1) scale(1.9 1.9)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -10.878809503745288 24.7 -10.878809503745288 37.24 0 C24.7 10.878809503745288 5.7 10.878809503745288 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -7.615166652621701 23.56 -7.615166652621701 34.96 0 C23.56 7.615166652621701 6.84 7.615166652621701 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(773.7 487.6) rotate(94.7) scale(-2.0 2.0)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -6.796649558935314 24.7 -6.796649558935314 37.24 0 C24.7 6.796649558935314 5.7 6.796649558935314 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -4.75765469125472 23.56 -4.75765469125472 34.96 0 C23.56 4.75765469125472 6.84 4.75765469125472 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(580.9 508.9) rotate(276.5) scale(-2.0 2.0)">
+    <ellipse cx="4" cy="18.75" rx="36.1" ry="9" fill="#000" opacity="0.55" filter="url(#blur10-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="url(#shell-g-pistachio)"/>
+    <ellipse rx="38" ry="25" fill="#7A5C2E" opacity="0.18" filter="url(#noise-g-pistachio)"/>
+    <path d="M-9.5 1 C5.7 -7.334212002810091 24.7 -7.334212002810091 37.24 0 C24.7 7.334212002810091 5.7 7.334212002810091 -9.5 1Z" fill="#6E3B5A"/>
+    <path d="M-6.84 1 C6.84 -5.133948401967063 23.56 -5.133948401967063 34.96 0 C23.56 5.133948401967063 6.84 5.133948401967063 -6.84 1Z" fill="url(#pista-g-pistachio)"/>
+    <path d="M-37.24 1 L-9.5 1" stroke="#8A6B3C" stroke-width="1.4" opacity="0.7"/>
+    <path d="M-26.599999999999998 -12.5 Q-11.4 -23.75 9.5 -20" stroke="#fff" stroke-width="4" opacity="0.4" fill="none" stroke-linecap="round" filter="url(#blur4-g-pistachio)"/>
+    <path d="M-22.8 13.750000000000002 Q0 23.75 22.8 13.750000000000002" stroke="#8A6B3C" stroke-width="3" opacity="0.25" fill="none" filter="url(#blur4-g-pistachio)"/>
+  </g><g transform="translate(170.0 560.0) rotate(20.0) scale(1.8)"><ellipse rx="15" ry="9" fill="url(#pista-g-pistachio)"/><path d="M-13 3 Q0 9 13 3" stroke="#7B4A63" stroke-width="1.6" fill="none" opacity="0.55"/><ellipse cx="-4" cy="-3.5" rx="6" ry="2" fill="#fff" opacity="0.35"/></g><g transform="translate(720.0 575.0) rotate(-25.0) scale(1.7)"><ellipse rx="15" ry="9" fill="url(#pista-g-pistachio)"/><path d="M-13 3 Q0 9 13 3" stroke="#7B4A63" stroke-width="1.6" fill="none" opacity="0.55"/><ellipse cx="-4" cy="-3.5" rx="6" ry="2" fill="#fff" opacity="0.35"/></g><g transform="translate(600.0 610.0) rotate(10.0) scale(1.6)"><ellipse rx="15" ry="9" fill="url(#pista-g-pistachio)"/><path d="M-13 3 Q0 9 13 3" stroke="#7B4A63" stroke-width="1.6" fill="none" opacity="0.55"/><ellipse cx="-4" cy="-3.5" rx="6" ry="2" fill="#fff" opacity="0.35"/></g>
+</svg>

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "kesar-dry-fruit",
+    "name": "Kesar Dry Fruit",
+    "description": "Our signature kulfi – rich saffron flavour with dry fruits in every bite.",
+    "details": "The flavour that started it all. Kesar Dry Fruit brings together the golden warmth of saffron and the crunch of dry fruits in a dense, slow-melting kulfi – a true taste of tradition.",
+    "image": "images/flavours/kesar-dry-fruit.webp",
+    "accent": "#E59F3A",
+    "ingredients": [],
+    "status": "published",
+    "featured": true,
+    "displayOrder": 1
+  },
+  {
+    "id": "malai",
+    "name": "Malai",
+    "description": "The timeless classic – creamy, rich and comforting.",
+    "details": "Malai kulfi is where every kulfi story begins. Smooth, creamy and full of milky richness, it is a simple pleasure done properly.",
+    "image": "images/flavours/malai.webp",
+    "accent": "#D3BC8C",
+    "ingredients": [],
+    "status": "published",
+    "featured": true,
+    "displayOrder": 2
+  },
+  {
+    "id": "pista",
+    "name": "Pista",
+    "description": "A much-loved favourite with the nutty flavour of pistachio.",
+    "details": "Pista kulfi celebrates the distinctive, gently sweet flavour of pistachio in a rich, traditional kulfi.",
+    "image": "images/flavours/pista.webp",
+    "accent": "#9DBC74",
+    "ingredients": [],
+    "status": "published",
+    "featured": true,
+    "displayOrder": 3
+  },
+  {
+    "id": "badam",
+    "name": "Badam",
+    "description": "Rich almond kulfi with a warm, nutty character.",
+    "details": "Badam kulfi pairs the delicate flavour of almonds with the creamy depth of a traditional kulfi.",
+    "image": "images/flavours/badam.webp",
+    "accent": "#C49C6C",
+    "ingredients": [],
+    "status": "published",
+    "featured": false,
+    "displayOrder": 4
+  },
+  {
+    "id": "mango",
+    "name": "Mango",
+    "description": "Sunny, fruity and irresistibly smooth.",
+    "details": "Mango kulfi brings the much-loved flavour of mango to a classic kulfi – bright, fruity and creamy.",
+    "image": "images/flavours/mango.webp",
+    "accent": "#EC9530",
+    "ingredients": [],
+    "status": "published",
+    "featured": false,
+    "displayOrder": 5
+  },
+  {
+    "id": "rose",
+    "name": "Rose",
+    "description": "Delicately floral with a gentle, fragrant sweetness.",
+    "details": "Rose kulfi offers a soft floral note that pairs beautifully with the richness of kulfi – elegant and refreshing.",
+    "image": "images/flavours/rose.webp",
+    "accent": "#E596AB",
+    "ingredients": [],
+    "status": "published",
+    "featured": false,
+    "displayOrder": 6
+  },
+  {
+    "id": "chocolate",
+    "name": "Chocolate",
+    "description": "A rich chocolate twist on traditional kulfi.",
+    "details": "For chocolate lovers – the deep flavour of chocolate meets the dense, creamy texture of kulfi.",
+    "image": "images/flavours/chocolate.webp",
+    "accent": "#CDA27A",
+    "ingredients": [],
+    "status": "published",
+    "featured": false,
+    "displayOrder": 7
+  },
+  {
+    "id": "paan",
+    "name": "Paan",
+    "description": "A refreshing, distinctive flavour inspired by traditional paan.",
+    "details": "Paan kulfi captures the cooling, aromatic flavour of the classic after-meal paan in a creamy kulfi.",
+    "image": "images/flavours/paan.webp",
+    "accent": "#98BA80",
+    "ingredients": [],
+    "status": "published",
+    "featured": false,
+    "displayOrder": 8
+  },
+  {
+    "id": "sitaphal",
+    "name": "Sitaphal",
+    "description": "Example of an upcoming flavour – hidden until its status is set to published.",
+    "details": "This entry demonstrates how draft products stay hidden. Change \"status\" to \"published\" to show it on the website.",
+    "image": "images/flavours/sitaphal.svg",
+    "accent": "#CFC6A8",
+    "ingredients": [],
+    "status": "draft",
+    "featured": false,
+    "displayOrder": 9
+  }
+]

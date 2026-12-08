@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="A clay kulhad filled with milk">
+<defs>
+  <filter id="blur4-ing-milk" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="blur10-ing-milk" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+  <filter id="blur22-ing-milk" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+  <filter id="noise-ing-milk" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.6 0"/>
+    <feComposite operator="in" in2="SourceGraphic"/>
+  </filter>
+  <radialGradient id="bg-ing-milk" cx="50%" cy="40%" r="75%">
+    <stop offset="0" stop-color="#262a3d"/><stop offset="0.5" stop-color="#10121D"/><stop offset="1" stop-color="#06070b"/>
+  </radialGradient>
+  <radialGradient id="glow-ing-milk" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#D9AD37" stop-opacity="0.32"/><stop offset="1" stop-color="#D9AD37" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="gold-ing-milk" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F3D27A"/><stop offset="0.5" stop-color="#D9AD37"/><stop offset="1" stop-color="#9C7420"/>
+  </linearGradient>
+  <linearGradient id="stick-ing-milk" x1="0" x2="1">
+    <stop offset="0" stop-color="#B98E5A"/><stop offset="0.35" stop-color="#E9CF9E"/><stop offset="0.7" stop-color="#D2AE74"/><stop offset="1" stop-color="#9C7444"/>
+  </linearGradient>
+  <radialGradient id="pista-ing-milk" cx="40%" cy="35%" r="70%">
+    <stop offset="0" stop-color="#D4E78E"/><stop offset="0.55" stop-color="#9DC255"/><stop offset="1" stop-color="#5F8A2E"/>
+  </radialGradient>
+  <linearGradient id="almondsl-ing-milk" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#FBF1DC"/><stop offset="1" stop-color="#E2CB9E"/>
+  </linearGradient>
+  <radialGradient id="spot-ing-milk" cx="50%" cy="45%" r="65%">
+    <stop offset="0" stop-color="#2b2f44"/><stop offset="0.6" stop-color="#141726"/><stop offset="1" stop-color="#07080c"/>
+  </radialGradient>
+  <linearGradient id="table-ing-milk" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+  </linearGradient>
+</defs>
+<rect width="600" height="600" fill="url(#spot-ing-milk)"/>
+<rect width="600" height="600" fill="#000" opacity="0.06" filter="url(#noise-ing-milk)"/>
+<rect y="330" width="600" height="270" fill="url(#table-ing-milk)"/>
+<g transform="translate(300 330) scale(1.35) translate(-300 -330)"><defs>
+    <linearGradient id="clay-ing-milk" x1="0" x2="1"><stop offset="0" stop-color="#6A3418"/><stop offset="0.35" stop-color="#B8693A"/><stop offset="0.6" stop-color="#9C5228"/><stop offset="1" stop-color="#5A2B12"/></linearGradient>
+    <radialGradient id="milk-ing-milk" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#FFFDF7"/><stop offset="0.7" stop-color="#F6EEDC"/><stop offset="1" stop-color="#E2D3B4"/></radialGradient>
+  </defs>
+  <g transform="translate(300 320)">
+    <ellipse cx="10" cy="118" rx="120" ry="20" fill="#000" opacity="0.65" filter="url(#blur10-ing-milk)"/>
+    <path d="M-100 -80 L100 -80 L78 105 Q0 122 -78 105 Z" fill="url(#clay-ing-milk)"/>
+    <path d="M-100 -80 L100 -80 L78 105 Q0 122 -78 105 Z" fill="#000" opacity="0.25" filter="url(#noise-ing-milk)"/>
+    <path d="M-92 -40 Q0 -28 92 -40" stroke="#4E2410" stroke-width="2" opacity="0.4" fill="none"/>
+    <path d="M-62 -60 L-50 96" stroke="#E6A06A" stroke-width="10" opacity="0.25" stroke-linecap="round" filter="url(#blur4-ing-milk)"/>
+    <ellipse cx="0" cy="-80" rx="100" ry="24" fill="#7A3C1C"/>
+    <ellipse cx="0" cy="-78" rx="90" ry="19" fill="url(#milk-ing-milk)"/>
+    <path d="M58 -66 C62 -40 54 -30 60 -14 C64 -4 72 -6 70 -18 C68 -34 74 -50 72 -64Z" fill="#F7F0E0"/>
+    <ellipse cx="-25" cy="-82" rx="30" ry="5" fill="#fff" opacity="0.7"/>
+  </g>
+      <path d="M265.0 238.0 Q263.8 240.8 266.4 251.9" stroke="#C92410" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M266.4 251.9 l0.2 2.1" stroke="#E8741E" stroke-width="2.4" stroke-linecap="round"/><path d="M305.0 236.0 Q313.4 227.2 316.3 226.3" stroke="#B9180E" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M316.3 226.3 l2.0 -1.7" stroke="#E8741E" stroke-width="2.4" stroke-linecap="round"/><path d="M285.0 246.0 Q285.9 237.8 290.4 232.5" stroke="#8C0D08" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M290.4 232.5 l0.8 -2.0" stroke="#E8741E" stroke-width="2.4" stroke-linecap="round"/></g>
+</svg>
